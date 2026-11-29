@@ -1,0 +1,118 @@
+---
+import appStyles from "$/styles/_styles.css?url";
+
+interface Props {
+  title: string;
+  description: string;
+
+  ogImage?: string;
+  ogType?: "website" | "article";
+
+  schema?: Record<string, unknown> | Array<Record<string, unknown>>;
+
+  // For `ogType: article`
+  publishedTime?: string;
+  modifiedTime?: string;
+
+  canonical?: string;
+  noindex?: boolean;
+  lang?: string;
+}
+
+const {
+  title,
+  description,
+
+  ogImage = "/og-image-primary.webp",
+  ogType = "website",
+
+  schema = {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    name: title,
+    description: description,
+    url: Astro.url.href,
+  },
+
+  publishedTime,
+  modifiedTime,
+
+  canonical,
+  noindex = false,
+  lang = "en",
+} = Astro.props;
+
+// Build canonical URL from Astro's configured site URL.
+const siteURL = Astro.site ?? Astro.url;
+const canonicalURL = canonical ? new URL(canonical, siteURL) : Astro.url;
+const ogImageURL = new URL(ogImage, siteURL);
+---
+
+<html {lang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="generator" content={Astro.generator} />
+
+    <link rel="stylesheet" href={appStyles} />
+
+    <!-- Primary SEO -->
+    <title>{title}</title>
+    <meta name="description" content={description} />
+
+    <!-- Open Graph -->
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+
+    <meta property="og:url" content={canonicalURL} />
+
+    <meta property="og:type" content={ogType} />
+    <meta property="og:image" content={ogImageURL} />
+
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+
+    <meta name="twitter:image" content={ogImageURL} />
+
+    <!-- Structured data -->
+    {schema && (
+      <script
+        type="application/ld+json"
+        set:html={JSON.stringify(schema)}
+        is:inline
+      />
+    )}
+
+    {publishedTime && (
+      <meta property="article:published_time" content={publishedTime} />
+    )}
+
+    {modifiedTime && (
+      <meta property="article:modified_time" content={modifiedTime} />
+    )}
+
+    <link rel="canonical" href={canonicalURL} />
+
+    {noindex && <meta name="robots" content="noindex, nofollow" />}
+
+    <!-- Favicon -->
+    <link rel="icon" href="/favicon.svg" />
+
+    <slot name="head" />
+  </head>
+
+  <body>
+    <div class="page-wrapper">
+      <header>Header</header>
+
+      <main class="flex-grow">
+        <slot />
+      </main>
+
+      <footer>Footer</footer>
+    </div>
+  </body>
+</html>
