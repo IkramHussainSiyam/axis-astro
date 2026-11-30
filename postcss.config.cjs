@@ -4,7 +4,7 @@ module.exports = {
   plugins: [
     postcssFunctions({
       functions: {
-        bkp: function (size = "lg", type = "rem") {
+        bkp: function (size = "lg", type = "em") {
           const sizeMap = {
             lg: "64", // 1024px
             md: "48", // 768px
