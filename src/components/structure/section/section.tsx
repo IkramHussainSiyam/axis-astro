@@ -1,0 +1,71 @@
+import { cssVars } from "$/utils";
+import { type TGeneralSpace, type TSectionSpace } from "$/utils/types";
+import clsx from "clsx";
+import type { ComponentProps } from "react";
+import "./Section.css";
+
+type Props = ComponentProps<"section"> & {
+  hidden?: boolean;
+  theme?: "light" | "dark" | "brand";
+  spaceTop?: TSectionSpace;
+  spaceBottom?: TSectionSpace;
+  fullHeight?: boolean;
+  rowGap?: "inherit" | "none" | TGeneralSpace;
+};
+
+/**
+ * @param hidden `true | false`.
+ * @param theme `"light" | "dark" | "brand"`.
+ * @param spaceTop `"none" | "sm" | "md" | "lg" | "nav"`.
+ * @param spaceBottom `"none" | "sm" | "md" | "lg" | "nav"`.
+ * @param fullHeight `true | false`.
+ * @param rowGap `"inherit" | "none" | "1" - "10"`.
+ */
+export default function Section({
+  hidden = false,
+  theme,
+  spaceTop,
+  spaceBottom,
+  fullHeight = false,
+  rowGap,
+
+  className,
+  style: inlineStyles,
+  children,
+
+  ...rest
+}: Props) {
+  if (hidden) {
+    return;
+  }
+
+  const style = cssVars(
+    {
+      "--_space-top":
+        spaceTop && (spaceTop === "none" ? "0" : `var(--sp-sec-${spaceTop})`),
+      "--_space-bottom":
+        spaceBottom &&
+        (spaceBottom === "none" ? "0" : `var(--sp-sec-${spaceBottom})`),
+      "--_row-gap":
+        rowGap &&
+        (rowGap === "none"
+          ? "0"
+          : rowGap === "inherit"
+            ? "inherit"
+            : `var(--sp-${rowGap})`),
+      "--_height": fullHeight ? "100svh" : "",
+    },
+    inlineStyles,
+  );
+
+  return (
+    <section
+      className={clsx("section", className)}
+      data-theme={theme}
+      style={style}
+      {...rest}
+    >
+      {children}
+    </section>
+  );
+}

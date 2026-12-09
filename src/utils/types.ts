@@ -11,7 +11,7 @@ export type TGeneralSpace =
   | "8"
   | "9"
   | "10";
-export type TSectionSpace = "none" | "sm" | "md" | "lg" | "nav";
+export type TSectionSpace = "none" | "sm" | "md" | "lg" | "header";
 
 export type TScreenSizes<T extends unknown> = {
   base?: T;

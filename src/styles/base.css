@@ -35,13 +35,17 @@
   --focus-offset: 0.25rem;
 
   /* -------------------------- */
-  /* --- Spacings  */
+  /* --- Section Space  */
   /* -------------------------- */
 
   --sp-sec-sm: fluid(3rem, 2rem);
   --sp-sec-md: fluid(5rem, 3rem);
   --sp-sec-lg: fluid(7rem, 3.25rem);
   --sp-sec-header: var(--header-total);
+
+  /* -------------------------- */
+  /* --- General Space  */
+  /* -------------------------- */
 
   --sp-1: fluid(0.5rem, 0.375rem);
   --sp-2: fluid(0.75rem, 0.625rem);

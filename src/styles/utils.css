@@ -155,17 +155,17 @@
   padding-block-start: var(--sp-10);
 }
 
-.pbs-sec-md {
-  padding-block-start: var(--sp-sec-md);
-}
 .pbs-sec-sm {
   padding-block-start: var(--sp-sec-sm);
+}
+.pbs-sec-md {
+  padding-block-start: var(--sp-sec-md);
 }
 .pbs-sec-lg {
   padding-block-start: var(--sp-sec-lg);
 }
-.pbs-sec-nav {
-  padding-block-start: var(--sp-sec-nav);
+.pbs-sec-header {
+  padding-block-start: var(--sp-sec-header);
 }
 
 .pbe-0 {
@@ -765,7 +765,7 @@
 .block-size-full {
   block-size: 100%;
 }
-.min-block-size-screen {
+.min-block-size-svh {
   min-block-size: 100svh;
 }
 
