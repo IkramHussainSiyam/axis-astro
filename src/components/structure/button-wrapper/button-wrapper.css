@@ -1,0 +1,26 @@
+@layer components {
+  .button-wrapper {
+    --_col-gap: var(--space-3);
+    --_row-gap: var(--space-3);
+
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: var(--_alignment, revert);
+
+    column-gap: var(--_col-gap);
+    row-gap: var(--_row-gap);
+
+    margin-block-start: var(--space-5);
+    margin-block-end: var(--space-5);
+
+    &[data-variant='fill-xs']{}
+
+    @media (width <= bkp(sm)) {
+      width: 100%;
+      flex-flow: column;
+      align-items: stretch;
+      justify-content: revert;
+    }
+  }
+}
