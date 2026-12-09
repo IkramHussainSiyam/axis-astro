@@ -148,6 +148,7 @@
   --ts-margin: var(--sp-4);
 }
 
+body,
 [data-text-style="md"] {
   --ts-fs: var(--fs-md);
   --ts-ff: var(--ff-primary);
