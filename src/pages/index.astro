@@ -1,4 +1,5 @@
 ---
+import Container from "$/components/structure/container/container";
 import Section from "$/components/structure/section/section";
 import BaseLayout from "../layouts/BaseLayout.astro";
 ---
@@ -7,5 +8,10 @@ import BaseLayout from "../layouts/BaseLayout.astro";
   title="Axis Web Framework - By Ikram"
   description="Discover Axis, a state-of-the-art flexible Webflow framework designed to build clean, scalable, and fully responsive websites with modular components and best practices."
 >
-  <Section>Home</Section>
+  <Section>
+    <Container>
+      <div>Home</div>
+      <div>Hello</div>
+    </Container>
+  </Section>
 </BaseLayout>

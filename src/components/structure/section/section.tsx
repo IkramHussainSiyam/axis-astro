@@ -2,7 +2,7 @@ import { cssVars } from "$/utils";
 import { type TGeneralSpace, type TSectionSpace } from "$/utils/types";
 import clsx from "clsx";
 import type { ComponentProps } from "react";
-import "./Section.css";
+import "./section.css";
 
 type Props = ComponentProps<"section"> & {
   hidden?: boolean;
@@ -35,10 +35,6 @@ export default function Section({
 
   ...rest
 }: Props) {
-  if (hidden) {
-    return;
-  }
-
   const style = cssVars(
     {
       "--_space-top":
@@ -57,6 +53,10 @@ export default function Section({
     },
     inlineStyles,
   );
+
+  if (hidden) {
+    return;
+  }
 
   return (
     <section
