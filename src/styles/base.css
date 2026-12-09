@@ -109,6 +109,120 @@
   --fw-secondary-regular: 400;
 
   /* -------------------------- */
+  /* --- Text Styles  */
+  /* -------------------------- */
+
+  /* ---------- LG ---------- */
+
+  --ts-lg-fs: var(--fs-lg);
+  --ts-lg-ff: var(--ff-primary);
+  --ts-lg-fw: var(--fw-primary-regular);
+  --ts-lg-lh: var(--lh-xl);
+  --ts-lg-tt: normal;
+  --ts-lg-tw: pretty;
+  --ts-lg-ls: var(--ls-normal);
+  --ts-lg-margin: var(--sp-4);
+
+  /* ---------- MD ---------- */
+
+  --ts-md-fs: var(--fs-md);
+  --ts-md-ff: var(--ff-primary);
+  --ts-md-fw: var(--fw-primary-regular);
+  --ts-md-lh: var(--lh-xl);
+  --ts-md-tt: normal;
+  --ts-md-tw: pretty;
+  --ts-md-ls: var(--ls-normal);
+  --ts-md-margin: var(--sp-4);
+
+  /* ---------- SM ---------- */
+
+  --ts-sm-fs: var(--fs-sm);
+  --ts-sm-ff: var(--ff-primary);
+  --ts-sm-fw: var(--fw-primary-regular);
+  --ts-sm-lh: var(--lh-xl);
+  --ts-sm-tt: normal;
+  --ts-sm-tw: pretty;
+  --ts-sm-ls: var(--ls-normal);
+  --ts-sm-margin: var(--sp-4);
+
+  /* ---------- Display ---------- */
+
+  --ts-display-fs: var(--fs-display);
+  --ts-display-ff: var(--ff-secondary);
+  --ts-display-fw: var(--fw-secondary-regular);
+  --ts-display-lh: var(--lh-sm);
+  --ts-display-tt: normal;
+  --ts-display-tw: balance;
+  --ts-display-ls: var(--ls-normal);
+  --ts-display-margin: var(--sp-7);
+
+  /* ---------- H1 ---------- */
+
+  --ts-h1-fs: var(--fs-h1);
+  --ts-h1-ff: var(--ff-secondary);
+  --ts-h1-fw: var(--fw-secondary-regular);
+  --ts-h1-lh: var(--lh-sm);
+  --ts-h1-tt: normal;
+  --ts-h1-tw: balance;
+  --ts-h1-ls: var(--ls-normal);
+  --ts-h1-margin: var(--sp-7);
+
+  /* ---------- H2 ---------- */
+
+  --ts-h2-fs: var(--fs-h2);
+  --ts-h2-ff: var(--ff-secondary);
+  --ts-h2-fw: var(--fw-secondary-regular);
+  --ts-h2-lh: var(--lh-sm);
+  --ts-h2-tt: normal;
+  --ts-h2-tw: balance;
+  --ts-h2-ls: var(--ls-normal);
+  --ts-h2-margin: var(--sp-7);
+
+  /* ---------- H3 ---------- */
+
+  --ts-h3-fs: var(--fs-h3);
+  --ts-h3-ff: var(--ff-secondary);
+  --ts-h3-fw: var(--fw-secondary-regular);
+  --ts-h3-lh: var(--lh-sm);
+  --ts-h3-tt: normal;
+  --ts-h3-tw: balance;
+  --ts-h3-ls: var(--ls-normal);
+  --ts-h3-margin: var(--sp-7);
+
+  /* ---------- H4 ---------- */
+
+  --ts-h4-fs: var(--fs-h4);
+  --ts-h4-ff: var(--ff-secondary);
+  --ts-h4-fw: var(--fw-secondary-regular);
+  --ts-h4-lh: var(--lh-md);
+  --ts-h4-tt: normal;
+  --ts-h4-tw: balance;
+  --ts-h4-ls: var(--ls-normal);
+  --ts-h4-margin: var(--sp-7);
+
+  /* ---------- H5 ---------- */
+
+  --ts-h5-fs: var(--fs-h5);
+  --ts-h5-ff: var(--ff-secondary);
+  --ts-h5-fw: var(--fw-secondary-regular);
+  --ts-h5-lh: var(--lh-lg);
+  --ts-h5-tt: normal;
+  --ts-h5-tw: pretty;
+  --ts-h5-ls: var(--ls-normal);
+  --ts-h5-margin: var(--sp-6);
+
+  /* ---------- H6 ---------- */
+
+  --ts-h6-fs: var(--fs-h6);
+  --ts-h6-ff: var(--ff-secondary);
+  --ts-h6-fw: var(--fw-secondary-regular);
+  --ts-h6-lh: var(--lh-lg);
+  --ts-h6-tt: normal;
+  --ts-h6-tw: pretty;
+  --ts-h6-ls: var(--ls-normal);
+  --ts-h6-margin: var(--sp-6);
+
+  /* -------------------------- */
   /* --- Color Swatch  */
   /* -------------------------- */
 
@@ -131,121 +245,6 @@
   --clr-brand-900: #150d02;
 
   --clr-brand-o10: color-mix(in oklch, var(--clr-brand-900) 15%, transparent);
-}
-
-/* -------------------------- */
-/* --- Text Styles  */
-/* -------------------------- */
-
-[data-text-style="lg"] {
-  --ts-fs: var(--fs-lg);
-  --ts-ff: var(--ff-primary);
-  --ts-fw: var(--fw-primary-regular);
-  --ts-lh: var(--lh-xl);
-  --ts-tt: normal;
-  --ts-tw: pretty;
-  --ts-ls: var(--ls-normal);
-  --ts-margin: var(--sp-4);
-}
-
-body,
-[data-text-style="md"] {
-  --ts-fs: var(--fs-md);
-  --ts-ff: var(--ff-primary);
-  --ts-fw: var(--fw-primary-regular);
-  --ts-lh: var(--lh-xl);
-  --ts-tt: normal;
-  --ts-tw: pretty;
-  --ts-ls: var(--ls-normal);
-  --ts-margin: var(--sp-4);
-}
-
-[data-text-style="sm"] {
-  --ts-fs: var(--fs-sm);
-  --ts-ff: var(--ff-primary);
-  --ts-fw: var(--fw-primary-regular);
-  --ts-lh: var(--lh-xl);
-  --ts-tt: normal;
-  --ts-tw: pretty;
-  --ts-ls: var(--ls-normal);
-  --ts-margin: var(--sp-4);
-}
-
-[data-text-style="display"] {
-  --ts-fs: var(--fs-display);
-  --ts-ff: var(--ff-secondary);
-  --ts-fw: var(--fw-secondary-regular);
-  --ts-lh: var(--lh-sm);
-  --ts-tt: normal;
-  --ts-tw: balance;
-  --ts-ls: var(--ls-normal);
-  --ts-margin: var(--sp-7);
-}
-
-[data-text-style="h1"] {
-  --ts-fs: var(--fs-h1);
-  --ts-ff: var(--ff-secondary);
-  --ts-fw: var(--fw-secondary-regular);
-  --ts-lh: var(--lh-sm);
-  --ts-tt: normal;
-  --ts-tw: balance;
-  --ts-ls: var(--ls-normal);
-  --ts-margin: var(--sp-7);
-}
-
-[data-text-style="h2"] {
-  --ts-fs: var(--fs-h2);
-  --ts-ff: var(--ff-secondary);
-  --ts-fw: var(--fw-secondary-regular);
-  --ts-lh: var(--lh-sm);
-  --ts-tt: normal;
-  --ts-tw: balance;
-  --ts-ls: var(--ls-normal);
-  --ts-margin: var(--sp-7);
-}
-
-[data-text-style="h3"] {
-  --ts-fs: var(--fs-h3);
-  --ts-ff: var(--ff-secondary);
-  --ts-fw: var(--fw-secondary-regular);
-  --ts-lh: var(--lh-sm);
-  --ts-tt: normal;
-  --ts-tw: balance;
-  --ts-ls: var(--ls-normal);
-  --ts-margin: var(--sp-7);
-}
-
-[data-text-style="h4"] {
-  --ts-fs: var(--fs-h4);
-  --ts-ff: var(--ff-secondary);
-  --ts-fw: var(--fw-secondary-regular);
-  --ts-lh: var(--lh-md);
-  --ts-tt: normal;
-  --ts-tw: balance;
-  --ts-ls: var(--ls-normal);
-  --ts-margin: var(--sp-7);
-}
-
-[data-text-style="h5"] {
-  --ts-fs: var(--fs-h5);
-  --ts-ff: var(--ff-secondary);
-  --ts-fw: var(--fw-secondary-regular);
-  --ts-lh: var(--lh-lg);
-  --ts-tt: normal;
-  --ts-tw: pretty;
-  --ts-ls: var(--ls-normal);
-  --ts-margin: var(--sp-6);
-}
-
-[data-text-style="h6"] {
-  --ts-fs: var(--fs-h6);
-  --ts-ff: var(--ff-secondary);
-  --ts-fw: var(--fw-secondary-regular);
-  --ts-lh: var(--lh-lg);
-  --ts-tt: normal;
-  --ts-tw: pretty;
-  --ts-ls: var(--ls-normal);
-  --ts-margin: var(--sp-6);
 }
 
 /* -------------------------- */
@@ -279,7 +278,7 @@ body,
   --text-1: var(--clr-dark);
   --text-2: color-mix(in oklch, var(--text-1) 70%, var(--bg-1));
   --text-3: color-mix(in oklch, var(--text-1) 50%, var(--bg-1));
-  --text-highlight: var(--clr-brand-600);
+  --text-highlight: #f8aa0e;
 
   --border: var(--clr-dark-o10);
 

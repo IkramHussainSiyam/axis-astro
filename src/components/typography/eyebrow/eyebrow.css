@@ -5,10 +5,11 @@
     display: flex;
     align-items: center;
     column-gap: var(--_col-gap);
-    margin-block-end: var(--ts-margin);
+
+    margin-block-end: var(--ts-md-margin);
 
     .eyebrow__marker {
-      flex: 1;
+      flex: none;
       inline-size: 0.38rem;
       aspect-ratio: var(--ratio-1x1);
       background-color: var(--clr-brand);
@@ -17,7 +18,7 @@
     }
 
     .eyebrow__text {
-      font-size: var(--ts-fs);
+      font-size: var(--ts-md-fs);
     }
   }
 }

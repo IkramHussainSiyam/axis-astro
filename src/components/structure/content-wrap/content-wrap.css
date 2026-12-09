@@ -6,9 +6,9 @@
     --_alignment-sm: var(--_alignment-md);
     --_alignment: var(--_alignment-base);
 
+    display: grid;
     align-items: var(--_alignment);
     justify-items: var(--_alignment);
-    justify-content: var(--_alignment);
     text-align: var(--_alignment);
 
     @media (width <= bkp(lg)) {
