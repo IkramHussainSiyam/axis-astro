@@ -1,7 +1,6 @@
 ---
 import Container from "$/components/structure/container/container";
-import ContentWrap from "$/components/structure/content-wrap/content-wrap";
-import HStack from "$/components/structure/h-stack/h-stack";
+import Grid from "$/components/structure/grid/grid";
 import Section from "$/components/structure/section/section";
 import BaseLayout from "../layouts/BaseLayout.astro";
 ---
@@ -12,7 +11,18 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 >
   <Section>
     <Container>
-     
+      <Grid variant="auto-fill">
+        <div class="test_div"></div>
+        <div class="test_div"></div>
+        <div class="test_div"></div>
+      </Grid>
     </Container>
   </Section>
 </BaseLayout>
+
+<style>
+  .test_div {
+    height: 12rem;
+    background-color: rgb(255, 232, 232);
+  }
+</style>

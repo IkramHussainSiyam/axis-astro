@@ -34,10 +34,10 @@ export default function ContentWrap<T extends TTags = "div">({
 
   const style = cssVars(
     {
-      "--_alignment-base": alignment?.base && `${alignment.base}`,
-      "--_alignment-lg": alignment?.lg && `${alignment.lg}`,
-      "--_alignment-md": alignment?.md && `${alignment.md}`,
-      "--_alignment-sm": alignment?.sm && `${alignment.sm}`,
+      "--_alignment-base": alignment?.base && alignment.base,
+      "--_alignment-lg": alignment?.lg && alignment.lg,
+      "--_alignment-md": alignment?.md && alignment.md,
+      "--_alignment-sm": alignment?.sm && alignment.sm,
     },
     inlineStyles,
   );
