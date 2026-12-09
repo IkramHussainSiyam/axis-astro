@@ -1,5 +1,9 @@
 ---
 import Container from "$/components/structure/container/container";
+import Layout, {
+  LayoutCol1,
+  LayoutCol2,
+} from "$/components/structure/layout/layout";
 import Section from "$/components/structure/section/section";
 import BaseLayout from "../layouts/BaseLayout.astro";
 ---
@@ -10,8 +14,22 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 >
   <Section>
     <Container>
-      <div>Home</div>
-      <div>Hello</div>
+      <Layout variant="columns-center">
+        <LayoutCol1>
+          <h1>Hello world</h1>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Fugit id
+            ratione harum eveniet! Cumque placeat ea consectetur, eum
+            repellendus quis.
+          </p>
+          <button>Click Me</button>
+        </LayoutCol1>
+        <LayoutCol2>
+          <figure class="image-wrap">
+            <img class="image" src="/test.png" alt="Romantic Couple" />
+          </figure>
+        </LayoutCol2>
+      </Layout>
     </Container>
   </Section>
 </BaseLayout>

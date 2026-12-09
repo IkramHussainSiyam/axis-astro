@@ -338,6 +338,15 @@
   margin-block: var(--sp-10);
 }
 
+.margin-trim {
+  > :first-child {
+    margin-block-start: 0;
+  }
+  > :last-child {
+    margin-block-end: 0;
+  }
+}
+
 /* ---------- Gap ---------- */
 
 .gap-inherit {
