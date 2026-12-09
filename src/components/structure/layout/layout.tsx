@@ -17,7 +17,7 @@ type LayoutProps = {
 
 /**
  * @param hidden `true | false`.
- * @param variant `"stacked" | "stacked-center" | "columns" | "columns-reverse" | "content-apart"`.
+ * @param variant `"stacked" | "stacked-center" | "columns" | "columns-reverse" | "columns-center" | "columns-reverse-center" | "content-apart"`.
  */
 export default function Layout({
   hidden = false,
@@ -54,6 +54,7 @@ type LayoutCol1Props<T extends ElementType = "div"> = PolymorphicProps<
 
 /**
  * @param hidden `true | false`.
+ * @param tag `"div" | "...Any HTML Tag"`.
  */
 export function LayoutCol1({
   hidden,
@@ -71,41 +72,31 @@ export function LayoutCol1({
   }
 
   return (
-    <Tag className={clsx("layout-col-1", className)} {...rest}>
+    <Tag className={clsx("column-1", className)} {...rest}>
       {children}
     </Tag>
   );
 }
 
-type LayoutCol2Props<T extends ElementType = "div"> = PolymorphicProps<
-  T,
-  {
-    hidden?: boolean;
-  }
-> &
-  ComponentPropsWithRef<"div">;
+type LayoutCol2Props = {
+  hidden?: boolean;
+} & ComponentPropsWithRef<"div">;
 
-/**
- * @param hidden `true | false`.
- */
 export function LayoutCol2({
   hidden,
-  tag,
 
   className,
   children,
 
   ...rest
 }: LayoutCol2Props) {
-  const Tag = tag ?? "div";
-
   if (hidden) {
     return;
   }
 
   return (
-    <Tag className={clsx("layout-col-2", className)} {...rest}>
+    <div className={clsx("column-2", className)} {...rest}>
       {children}
-    </Tag>
+    </div>
   );
 }
