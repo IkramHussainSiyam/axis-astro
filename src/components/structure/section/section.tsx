@@ -49,7 +49,7 @@ export default function Section({
           : rowGap === "inherit"
             ? "inherit"
             : `var(--sp-${rowGap})`),
-      "--_height": fullHeight ? "100svh" : "",
+      "--_height": fullHeight && "100svh",
     },
     inlineStyles,
   );

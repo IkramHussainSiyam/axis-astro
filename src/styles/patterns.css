@@ -37,7 +37,7 @@
   }
 }
 
-.iframe-wrapper {
+.iframe-wrap {
   --_aspect: var(--aspect-16x9);
 
   aspect-ratio: var(--_aspect);
