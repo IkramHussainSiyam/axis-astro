@@ -6,7 +6,9 @@ import Layout from "$/components/structure/layout/layout";
 import Section from "$/components/structure/section/section";
 import Eyebrow from "$/components/typography/eyebrow/eyebrow";
 import Text from "$/components/typography/text/text";
+import Button from "$/components/ui/button/button";
 import { getImage } from "astro:assets";
+import { Presentation } from "lucide-react";
 import coupleImage from "../assets/images/test.png";
 import BaseLayout from "../layouts/BaseLayout.astro";
 
@@ -36,8 +38,20 @@ const optCoupleImage = await getImage({
             at.
           </Text>
           <HStack variant="button-wrap">
-            <button>Get Started</button>
-            <button>Instant Quote</button>
+            <Button href="/contact">
+              Get Started
+              <Button.Icon />
+            </Button>
+            <Button
+              variant="secondary"
+              href="https://youtube.com"
+              target="_blank"
+            >
+              <Button.Icon>
+                <Presentation />
+              </Button.Icon>
+              Instant Quote
+            </Button>
           </HStack>
         </Layout.Column1>
         <Layout.Column2>

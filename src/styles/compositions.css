@@ -19,41 +19,6 @@
   aspect-ratio: var(--ratio-1x1);
 }
 
-.video {
-  --_aspect: var(--aspect-16x9);
-
-  padding: 0;
-  inline-size: 100%;
-  height: auto;
-  overflow: clip;
-  position: relative;
-
-  aspect-ratio: var(--_aspect);
-  background-color: var(--background-skeleton);
-
-  &.is-contain {
-    background-color: transparent;
-    object-fit: contain;
-  }
-}
-
-.iframe-wrap {
-  --_aspect: var(--aspect-16x9);
-
-  aspect-ratio: var(--_aspect);
-  position: relative;
-}
-iframe {
-  display: block;
-  inline-size: 100%;
-  block-size: 100%;
-
-  position: absolute;
-  inset: 0;
-
-  border: none;
-}
-
 .flex-x-nowrap {
   display: flex;
   align-content: center;
