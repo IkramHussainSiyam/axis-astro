@@ -32,10 +32,7 @@ type Props = Omit<ComponentPropsWithRef<"img">, "src" | "alt"> & {
 };
 
 /**
- * @param src
- * @param alt
- * @param variant
- * @param hidden
+ * @props `src` `alt` `variant` `imageFit` `imagePosition` `radius` `hidden`
  */
 export default function Img({
   src = "/placeholder.svg",

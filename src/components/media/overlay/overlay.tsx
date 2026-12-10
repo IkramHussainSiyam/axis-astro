@@ -12,9 +12,7 @@ type Props = Omit<ComponentPropsWithRef<"div">, "children"> & {
 };
 
 /**
- * @param variant
- * @param strength
- * @param hidden
+ * @props `variant` `strength` `hidden`
  */
 export default function Overlay({
   variant = "default",
