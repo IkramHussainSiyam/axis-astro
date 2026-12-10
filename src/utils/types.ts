@@ -20,6 +20,8 @@ export type ScreenSizes<T extends unknown> = {
   sm?: T;
 };
 
+export type RadiusSizes = "sm" | "md" | "lg" | "round";
+
 export type PolymorphicProps<
   Tag extends ElementType,
   OwnProps extends object = Record<never, never>,

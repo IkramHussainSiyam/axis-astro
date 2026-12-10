@@ -6,7 +6,15 @@ import Layout from "$/components/structure/layout/layout";
 import Section from "$/components/structure/section/section";
 import Eyebrow from "$/components/typography/eyebrow/eyebrow";
 import Text from "$/components/typography/text/text";
+import { getImage } from "astro:assets";
+import coupleImage from "../assets/images/test.png";
 import BaseLayout from "../layouts/BaseLayout.astro";
+
+const optCoupleImage = await getImage({
+  src: coupleImage,
+  width: 1320,
+  format: "webp",
+});
 ---
 
 <BaseLayout
@@ -33,7 +41,11 @@ import BaseLayout from "../layouts/BaseLayout.astro";
           </HStack>
         </Layout.Column1>
         <Layout.Column2>
-          <Img src="/test.png" alt="A romantic coupole" />
+          <Img
+            {...optCoupleImage.attributes}
+            src={optCoupleImage.src}
+            alt="Romantic couple"
+          />
         </Layout.Column2>
       </Layout>
     </Container>
