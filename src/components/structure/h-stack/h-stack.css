@@ -1,4 +1,4 @@
-@layer components {
+@layer compositions {
   .h-stack {
     --_row-gap: var(--sp-2);
     --_col-gap: var(--sp-2);

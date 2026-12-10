@@ -1,4 +1,4 @@
-@layer components {
+@layer compositions {
   .layout {
     --_row-gap: var(--sp-8);
     --_col-gap: var(--site-gutter);

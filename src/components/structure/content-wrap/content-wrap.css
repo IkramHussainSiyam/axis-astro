@@ -1,4 +1,4 @@
-@layer components {
+@layer compositions {
   .content-wrap {
     --_alignment-base: start;
     --_alignment-lg: var(--_alignment-base);

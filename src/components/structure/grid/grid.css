@@ -1,4 +1,4 @@
-@layer components {
+@layer compositions {
   .grid {
     --_cols-base: 2;
     --_cols-lg: 1;

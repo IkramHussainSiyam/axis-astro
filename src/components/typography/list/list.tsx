@@ -4,13 +4,6 @@ import { Check } from "lucide-react";
 import type { ComponentProps, ElementType } from "react";
 import "./list.css";
 
-type ListProps<T extends ElementType = "ul"> = PolymorphicProps<
-  T,
-  {
-    hidden?: boolean;
-  }
->;
-
 /**
  * @param hidden `true | false`.
  * @param tag `"ul" | "ol"`.
@@ -29,15 +22,18 @@ export default function List<T extends ElementType = "ul">({
   }
 
   return (
-    <Tag className={clsx("list_component", className)} {...rest}>
+    <Tag className={clsx("list-component", className)} {...rest}>
       {children}
     </Tag>
   );
 }
 
-type ListItemProps = ComponentProps<"li"> & {
-  hidden?: boolean;
-};
+type ListProps<T extends ElementType = "ul"> = PolymorphicProps<
+  T,
+  {
+    hidden?: boolean;
+  }
+>;
 
 List.Item = function ListItem({
   hidden = false,
@@ -46,13 +42,13 @@ List.Item = function ListItem({
   ...rest
 }: ListItemProps) {
   return (
-    <li className={clsx("list__item", className)} {...rest}>
+    <li className={clsx("list-item", className)} {...rest}>
       {children}
     </li>
   );
 };
 
-type ListItemIconProps = ComponentProps<"div"> & {
+type ListItemProps = ComponentProps<"li"> & {
   hidden?: boolean;
 };
 
@@ -67,4 +63,8 @@ List.Icon = function ListIcon({
       {children || <Check />}
     </div>
   );
+};
+
+type ListItemIconProps = ComponentProps<"div"> & {
+  hidden?: boolean;
 };

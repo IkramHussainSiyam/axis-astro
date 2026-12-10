@@ -1,7 +1,7 @@
 type CSSVars = Record<`--${string}`, string | number>;
 type StyleInput = React.CSSProperties & CSSVars;
 
-export function cssVars(
+export function mapInlineStyles(
   vars: Record<string, string | number | false | null | undefined>,
   extra?: React.CSSProperties,
 ): StyleInput | undefined {

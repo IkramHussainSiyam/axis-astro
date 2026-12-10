@@ -1,5 +1,5 @@
-import { cssVars } from "$/utils";
-import type { PolymorphicProps, TScreenSizes } from "$/utils/types";
+import { mapInlineStyles } from "$/utils";
+import type { PolymorphicProps, ScreenSizes } from "$/utils/types";
 import clsx from "clsx";
 import "./content-wrap.css";
 
@@ -10,7 +10,7 @@ type Props<T extends TTags = "div"> = PolymorphicProps<
   T,
   {
     hidden?: boolean;
-    alignment?: TScreenSizes<TAlignment>;
+    alignment?: ScreenSizes<TAlignment>;
   }
 >;
 
@@ -32,7 +32,7 @@ export default function ContentWrap<T extends TTags = "div">({
 }: Props<T>) {
   const Tag = tag ?? "div";
 
-  const style = cssVars(
+  const style = mapInlineStyles(
     {
       "--_alignment-base": alignment?.base && alignment.base,
       "--_alignment-lg": alignment?.lg && alignment.lg,

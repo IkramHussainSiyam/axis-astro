@@ -1,21 +1,6 @@
-@layer reset, base, patterns, components, utils;
+@layer reset, base, compositions, components, utils;
 
 @import "./reset.css" layer(reset);
 @import "./base.css" layer(base);
-@import "./patterns.css" layer(patterns);
+@import "./compositions.css" layer(compositions);
 @import "./utils.css" layer(utils);
-
-/* 
-
-1. Primary (1st)
-2. Secondary (2nd)
-3. Tertiary (3rd)
-4. Quaternary (4th)
-5. Quinary (5th)
-6. Senary (6th)
-7. Septenary (7th)
-8. Octonary (8th)
-9. Nonary (9th)
-10. Decenary (10th)
-
-*/

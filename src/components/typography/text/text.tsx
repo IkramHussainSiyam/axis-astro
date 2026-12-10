@@ -1,4 +1,4 @@
-import { cssVars } from "$/utils";
+import { mapInlineStyles } from "$/utils";
 import type { PolymorphicProps } from "$/utils/types";
 import clsx from "clsx";
 import type { ElementType } from "react";
@@ -49,7 +49,7 @@ export default function Text<T extends ElementType = "p">({
 }: Props<T>) {
   const Tag = tag ?? "p";
 
-  const style = cssVars(
+  const style = mapInlineStyles(
     {
       "--_mw": maxWidth && maxWidth > 0 && `${maxWidth}ch`,
     },

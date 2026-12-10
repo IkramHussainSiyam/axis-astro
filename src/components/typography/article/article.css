@@ -1,4 +1,4 @@
-@layer components {
+@layer compositions {
   .article {
     --_font-body: var(--ff-primary);
     --_font-heading: var(--ff-secondary);

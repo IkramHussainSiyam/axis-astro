@@ -1,15 +1,15 @@
-import { cssVars } from "$/utils";
-import type { PolymorphicProps, TGeneralSpace } from "$/utils/types";
+import { mapInlineStyles } from "$/utils";
+import type { GeneralSpace, PolymorphicProps } from "$/utils/types";
 import clsx from "clsx";
+import type { ElementType } from "react";
 import "./container.css";
 
-type TTag = "div" | "hgroup" | "header" | "footer";
-type Props<T extends TTag = "div"> = PolymorphicProps<
+type Props<T extends ElementType = "div"> = PolymorphicProps<
   T,
   {
     hidden?: boolean;
     type?: "main" | "full" | "article";
-    rowGap?: "inherit" | "none" | TGeneralSpace;
+    rowGap?: "inherit" | "none" | GeneralSpace;
   }
 >;
 
@@ -17,9 +17,9 @@ type Props<T extends TTag = "div"> = PolymorphicProps<
  * @param hidden `true | false`.
  * @param type `"main" | "full" | "article"`.
  * @param rowGap `"inherit" | "none" | "1" - "10"`.
- * @param tag `"div" | "hgroup" | "header" | "footer"`.
+ * @param tag `string` HTML Tag.
  */
-export default function Container<T extends TTag = "div">({
+export default function Container<T extends ElementType = "div">({
   hidden = false,
   type = "main",
   rowGap,
@@ -33,7 +33,7 @@ export default function Container<T extends TTag = "div">({
 }: Props<T>) {
   const Tag = tag ?? "div";
 
-  const style = cssVars(
+  const style = mapInlineStyles(
     {
       "--_row-gap":
         rowGap &&
@@ -52,14 +52,8 @@ export default function Container<T extends TTag = "div">({
 
   return (
     <Tag
-      className={clsx(
-        {
-          container: type === "main",
-          "container-full": type === "full",
-          "container-article": type === "article",
-        },
-        className,
-      )}
+      className={clsx("container", className)}
+      data-type={type !== "main" ? type : undefined}
       style={style}
       {...rest}
     >

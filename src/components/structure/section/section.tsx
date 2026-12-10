@@ -1,5 +1,5 @@
-import { cssVars } from "$/utils";
-import { type TGeneralSpace, type TSectionSpace } from "$/utils/types";
+import { mapInlineStyles } from "$/utils";
+import { type GeneralSpace, type SectionSpace } from "$/utils/types";
 import clsx from "clsx";
 import type { ComponentProps } from "react";
 import "./section.css";
@@ -7,10 +7,10 @@ import "./section.css";
 type Props = ComponentProps<"section"> & {
   hidden?: boolean;
   theme?: "light" | "dark" | "brand";
-  spaceTop?: TSectionSpace;
-  spaceBottom?: TSectionSpace;
+  spaceTop?: SectionSpace;
+  spaceBottom?: SectionSpace;
   fullHeight?: boolean;
-  rowGap?: "inherit" | "none" | TGeneralSpace;
+  rowGap?: "inherit" | "none" | GeneralSpace;
 };
 
 /**
@@ -35,7 +35,7 @@ export default function Section({
 
   ...rest
 }: Props) {
-  const style = cssVars(
+  const style = mapInlineStyles(
     {
       "--_space-top":
         spaceTop && (spaceTop === "none" ? "0" : `var(--sp-sec-${spaceTop})`),

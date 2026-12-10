@@ -1,7 +1,5 @@
-@layer components {
-  .container,
-  .container-article,
-  .container-full {
+@layer compositions {
+  .container {
     --_row-gap: var(--sp-10);
 
     display: grid;
@@ -13,11 +11,13 @@
     margin-inline: auto;
 
     position: relative;
-  }
-  .container-article {
-    max-inline-size: var(--mw-article);
-  }
-  .container-full {
-    max-inline-size: none;
+
+    &[data-type="article"] {
+      max-inline-size: var(--mw-article);
+    }
+
+    &[data-type="full"] {
+      max-inline-size: none;
+    }
   }
 }

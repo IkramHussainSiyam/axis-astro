@@ -1,5 +1,5 @@
-import { cssVars } from "$/utils";
-import type { PolymorphicProps, TScreenSizes } from "$/utils/types";
+import { mapInlineStyles } from "$/utils";
+import type { PolymorphicProps, ScreenSizes } from "$/utils/types";
 import clsx from "clsx";
 import type { ElementType } from "react";
 import "./grid.css";
@@ -17,7 +17,7 @@ type ColumnsProps = {
   colsWidth?: never;
   maxCols?: never;
 
-  colCount?: TScreenSizes<number>;
+  colCount?: ScreenSizes<number>;
 };
 
 type Props<T extends ElementType = "div"> = PolymorphicProps<
@@ -47,7 +47,7 @@ export default function Grid<T extends ElementType = "div">({
   const isAutoFit = variant === "auto-fit";
   const isColumns = variant === "columns";
 
-  const style = cssVars(
+  const style = mapInlineStyles(
     {
       "--_cols-width":
         (isAutoFit || isAutoFill) && colsWidth && `${colsWidth}rem`,

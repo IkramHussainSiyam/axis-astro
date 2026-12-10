@@ -1,6 +1,6 @@
 import type { ComponentProps, ElementType } from "react";
 
-export type TGeneralSpace =
+export type GeneralSpace =
   | "1"
   | "2"
   | "3"
@@ -11,9 +11,9 @@ export type TGeneralSpace =
   | "8"
   | "9"
   | "10";
-export type TSectionSpace = "none" | "sm" | "md" | "lg" | "header";
+export type SectionSpace = "none" | "sm" | "md" | "lg" | "header";
 
-export type TScreenSizes<T extends unknown> = {
+export type ScreenSizes<T extends unknown> = {
   base?: T;
   lg?: T;
   md?: T;
@@ -21,6 +21,9 @@ export type TScreenSizes<T extends unknown> = {
 };
 
 export type PolymorphicProps<
-  T extends ElementType,
-  Own extends object = Record<never, never>,
-> = Own & { tag?: T } & Omit<ComponentProps<T>, keyof Own | "tag">;
+  Tag extends ElementType,
+  OwnProps extends object = Record<never, never>,
+> = OwnProps & { tag?: Tag } & Omit<
+    ComponentProps<Tag>,
+    keyof OwnProps | "tag"
+  >;
