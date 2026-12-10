@@ -1,20 +1,8 @@
 import { cssVars } from "$/utils";
 import type { PolymorphicProps } from "$/utils/types";
 import clsx from "clsx";
+import type { ElementType } from "react";
 import "./text.css";
-
-type TTags =
-  | "h1"
-  | "h2"
-  | "h3"
-  | "h4"
-  | "h5"
-  | "h6"
-  | "p"
-  | "span"
-  | "strong"
-  | "em"
-  | "div";
 
 type TextStyle =
   | "inherit"
@@ -29,7 +17,7 @@ type TextStyle =
   | "h5"
   | "h6";
 
-type Props<T extends TTags = "p"> = PolymorphicProps<
+type Props<T extends ElementType = "p"> = PolymorphicProps<
   T,
   {
     hidden?: boolean;
@@ -46,7 +34,7 @@ type Props<T extends TTags = "p"> = PolymorphicProps<
  * @param highlightBold `true | false`.
  * @param tag `string` HTML tag name.
  */
-export default function Text<T extends TTags = "p">({
+export default function Text<T extends ElementType = "p">({
   hidden = false,
   textStyle = "md",
   maxWidth,

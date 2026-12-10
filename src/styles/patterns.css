@@ -12,6 +12,13 @@
   flex-direction: column;
 }
 
+.icon {
+  display: grid;
+  place-items: center;
+  inline-size: var(--ts-md-fs);
+  aspect-ratio: var(--ratio-1x1);
+}
+
 .image {
   inline-size: 100%;
   max-inline-size: 100%;

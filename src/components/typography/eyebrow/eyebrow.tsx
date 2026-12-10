@@ -1,32 +1,37 @@
+import type { PolymorphicProps } from "$/utils/types";
 import clsx from "clsx";
-import type { ComponentProps } from "react";
+import type { ElementType } from "react";
 import "./eyebrow.css";
 
-type Props = ComponentProps<"div"> & {
-  hidden?: boolean;
-  text: string;
-};
+type Props<T extends ElementType = "p"> = PolymorphicProps<
+  T,
+  {
+    hidden?: boolean;
+  }
+>;
 
 /**
  * @param hidden `true | false`.
- * @param text The text to display in the eyebrow component.
+ * @param tag `string` HTML tag name.
  */
-export default function Eyebrow({
+export default function Eyebrow<T extends ElementType = "p">({
   hidden = false,
-  text = "Eyebrow Text",
+  tag,
 
   className,
+  children = "Eyebrow Text",
 
   ...rest
-}: Props) {
+}: Props<T>) {
+  const Tag = tag || "p";
+
   if (hidden) {
     return;
   }
 
   return (
-    <div className={clsx("eyebrow_component", className)} {...rest}>
-      <div className="eyebrow__marker"></div>
-      <p className="eyebrow__text">{text}</p>
-    </div>
+    <Tag className={clsx("eyebrow", className)} {...rest}>
+      {children}
+    </Tag>
   );
 }

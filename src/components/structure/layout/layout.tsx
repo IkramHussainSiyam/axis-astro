@@ -56,7 +56,7 @@ type LayoutCol1Props<T extends ElementType = "div"> = PolymorphicProps<
  * @param hidden `true | false`.
  * @param tag `"div" | "...Any HTML Tag"`.
  */
-export function LayoutCol1({
+Layout.Column1 = function LayoutColumn1({
   hidden,
   tag,
 
@@ -76,13 +76,13 @@ export function LayoutCol1({
       {children}
     </Tag>
   );
-}
+};
 
 type LayoutCol2Props = {
   hidden?: boolean;
 } & ComponentPropsWithRef<"div">;
 
-export function LayoutCol2({
+Layout.Column2 = function LayoutColumn2({
   hidden,
 
   className,
@@ -99,4 +99,4 @@ export function LayoutCol2({
       {children}
     </div>
   );
-}
+};

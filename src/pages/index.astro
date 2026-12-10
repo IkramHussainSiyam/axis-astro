@@ -1,6 +1,9 @@
 ---
 import Container from "$/components/structure/container/container";
+import Layout from "$/components/structure/layout/layout";
 import Section from "$/components/structure/section/section";
+import Eyebrow from "$/components/typography/eyebrow/eyebrow";
+import Text from "$/components/typography/text/text";
 import BaseLayout from "../layouts/BaseLayout.astro";
 ---
 
@@ -9,7 +12,25 @@ import BaseLayout from "../layouts/BaseLayout.astro";
   description="Discover Axis, a state-of-the-art flexible Webflow framework designed to build clean, scalable, and fully responsive websites with modular components and best practices."
 >
   <Section>
-    <Container />
+    <Container>
+      <Layout variant="content-apart">
+        <Layout.Column1>
+          <Eyebrow>Welcome to My Astro Site</Eyebrow>
+          <Text tag="h1" textStyle="h1" maxWidth={16}>
+            Lorem ipsum dolor sit amet consectetur.
+          </Text>
+          <Text tag="p" textStyle="md" maxWidth={65}>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Aut veniam
+            totam, nam aliquam quod minus! Aperiam libero, error magni ex sunt
+            officia corrupti blanditiis asperiores sequi ducimus odio quibusdam
+            at.
+          </Text>
+        </Layout.Column1>
+        <Layout.Column2>
+          <button>Click Me</button>
+        </Layout.Column2>
+      </Layout>
+    </Container>
   </Section>
 </BaseLayout>
 
