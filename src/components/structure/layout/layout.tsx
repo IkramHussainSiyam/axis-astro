@@ -49,14 +49,13 @@ type LayoutCol1Props<T extends ElementType = "div"> = PolymorphicProps<
   {
     hidden?: boolean;
   }
-> &
-  ComponentPropsWithRef<"div">;
+>;
 
 /**
  * @param hidden `true | false`.
- * @param tag `"div" | "...Any HTML Tag"`.
+ * @param tag `string` HTML Tag".
  */
-Layout.Column1 = function LayoutColumn1({
+Layout.Column1 = function LayoutColumn1<T extends ElementType = "div">({
   hidden,
   tag,
 
@@ -64,7 +63,7 @@ Layout.Column1 = function LayoutColumn1({
   children,
 
   ...rest
-}: LayoutCol1Props) {
+}: LayoutCol1Props<T>) {
   const Tag = tag ?? "div";
 
   if (hidden) {

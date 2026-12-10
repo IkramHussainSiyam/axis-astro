@@ -1,4 +1,4 @@
-import type { ComponentProps, ElementType } from "react";
+import type { ComponentPropsWithRef, ElementType } from "react";
 
 export type GeneralSpace =
   | "1"
@@ -23,7 +23,7 @@ export type ScreenSizes<T extends unknown> = {
 export type PolymorphicProps<
   Tag extends ElementType,
   OwnProps extends object = Record<never, never>,
-> = OwnProps & { tag?: Tag } & Omit<
-    ComponentProps<Tag>,
-    keyof OwnProps | "tag"
-  >;
+  RequireTag extends boolean = false,
+> = OwnProps &
+  (RequireTag extends true ? { tag: Tag } : { tag?: Tag }) &
+  Omit<ComponentPropsWithRef<Tag>, keyof OwnProps | "tag">;

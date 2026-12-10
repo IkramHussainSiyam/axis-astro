@@ -1,16 +1,16 @@
 import { mapInlineStyles } from "$/utils";
 import type { PolymorphicProps, ScreenSizes } from "$/utils/types";
 import clsx from "clsx";
+import type { ElementType } from "react";
 import "./content-wrap.css";
 
-type TAlignment = "inherit" | "start" | "center" | "end";
+type Alignment = "inherit" | "start" | "center" | "end";
 
-type TTags = "div" | "hgroup" | "header" | "footer";
-type Props<T extends TTags = "div"> = PolymorphicProps<
+type Props<T extends ElementType = "div"> = PolymorphicProps<
   T,
   {
     hidden?: boolean;
-    alignment?: ScreenSizes<TAlignment>;
+    alignment?: ScreenSizes<Alignment>;
   }
 >;
 
@@ -19,7 +19,7 @@ type Props<T extends TTags = "div"> = PolymorphicProps<
  * @param alignment `"inherit" | "start" | "center" | "end"`.
  * @param tag `"div" | "hgroup" | "header" | "footer"`.
  */
-export default function ContentWrap<T extends TTags = "div">({
+export default function ContentWrap<T extends ElementType = "div">({
   hidden = false,
   alignment,
   tag,

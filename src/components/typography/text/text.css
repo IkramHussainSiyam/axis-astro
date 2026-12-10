@@ -1,11 +1,11 @@
 @layer components {
   .text {
-    --_mw: 60ch;
+    --_mw: revert;
 
     inline-size: 100%;
     max-inline-size: var(--_mw);
 
-    &.highlight-bold strong {
+    &[data-highlight-bold] strong {
       font-weight: inherit;
       color: var(--text-highlight);
     }

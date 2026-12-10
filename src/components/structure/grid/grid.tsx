@@ -5,7 +5,7 @@ import type { ElementType } from "react";
 import "./grid.css";
 
 type AutoFitProps = {
-  variant: "auto-fit" | "auto-fill";
+  variant: "autofit" | "autofill";
   colsWidth?: number;
   maxCols?: number;
 
@@ -43,8 +43,8 @@ export default function Grid<T extends ElementType = "div">({
 }: Props<T>) {
   const Tag = tag ?? "div";
 
-  const isAutoFill = variant === "auto-fill";
-  const isAutoFit = variant === "auto-fit";
+  const isAutoFill = variant === "autofill";
+  const isAutoFit = variant === "autofit";
   const isColumns = variant === "columns";
 
   const style = mapInlineStyles(
@@ -67,14 +67,8 @@ export default function Grid<T extends ElementType = "div">({
 
   return (
     <Tag
-      className={clsx(
-        {
-          grid: isColumns,
-          "grid-autofit": isAutoFit,
-          "grid-autofill": isAutoFill,
-        },
-        className,
-      )}
+      className={clsx("grid", className)}
+      data-variant={variant}
       style={style}
       {...rest}
     >

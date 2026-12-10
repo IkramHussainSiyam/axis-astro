@@ -21,10 +21,11 @@ type Props<T extends ElementType = "p"> = PolymorphicProps<
   T,
   {
     hidden?: boolean;
-    textStyle?: TextStyle;
-    maxWidth?: number;
+    textStyle: TextStyle;
+    maxWidth: number;
     highlightBold?: boolean;
-  }
+  },
+  true
 >;
 
 /**
@@ -36,10 +37,10 @@ type Props<T extends ElementType = "p"> = PolymorphicProps<
  */
 export default function Text<T extends ElementType = "p">({
   hidden = false,
-  textStyle = "md",
+  tag,
+  textStyle,
   maxWidth,
   highlightBold = false,
-  tag,
 
   className,
   children,
@@ -47,11 +48,11 @@ export default function Text<T extends ElementType = "p">({
 
   ...rest
 }: Props<T>) {
-  const Tag = tag ?? "p";
+  const Tag: ElementType = tag;
 
   const style = mapInlineStyles(
     {
-      "--_mw": maxWidth && maxWidth > 0 && `${maxWidth}ch`,
+      "--_mw": maxWidth > 0 && `${maxWidth}ch`,
     },
     inlineStyle,
   );
@@ -62,14 +63,9 @@ export default function Text<T extends ElementType = "p">({
 
   return (
     <Tag
-      className={clsx(
-        "text",
-        {
-          "highlight-bold": highlightBold,
-        },
-        className,
-      )}
+      className={clsx("text", className)}
       data-text-style={textStyle !== "inherit" ? textStyle : undefined}
+      data-highlight-bold={highlightBold ? "" : undefined}
       style={style}
       {...rest}
     >

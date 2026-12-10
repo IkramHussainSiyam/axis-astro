@@ -1,7 +1,7 @@
 import type { PolymorphicProps } from "$/utils/types";
 import clsx from "clsx";
 import { Check } from "lucide-react";
-import type { ComponentProps, ElementType } from "react";
+import type { ComponentPropsWithRef, ElementType } from "react";
 import "./list.css";
 
 /**
@@ -48,7 +48,7 @@ List.Item = function ListItem({
   );
 };
 
-type ListItemProps = ComponentProps<"li"> & {
+type ListItemProps = ComponentPropsWithRef<"li"> & {
   hidden?: boolean;
 };
 
@@ -59,12 +59,12 @@ List.Icon = function ListIcon({
   ...rest
 }: ListItemIconProps) {
   return (
-    <div className={clsx("icon", className)} {...rest}>
+    <div className={clsx("list-icon | icon", className)} {...rest}>
       {children || <Check />}
     </div>
   );
 };
 
-type ListItemIconProps = ComponentProps<"div"> & {
+type ListItemIconProps = ComponentPropsWithRef<"div"> & {
   hidden?: boolean;
 };

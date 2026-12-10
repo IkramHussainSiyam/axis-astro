@@ -3,6 +3,7 @@ import Container from "$/components/structure/container/container";
 import Layout from "$/components/structure/layout/layout";
 import Section from "$/components/structure/section/section";
 import Eyebrow from "$/components/typography/eyebrow/eyebrow";
+import List from "$/components/typography/list/list";
 import Text from "$/components/typography/text/text";
 import BaseLayout from "../layouts/BaseLayout.astro";
 ---
@@ -25,6 +26,16 @@ import BaseLayout from "../layouts/BaseLayout.astro";
             officia corrupti blanditiis asperiores sequi ducimus odio quibusdam
             at.
           </Text>
+          <List>
+            <List.Item>
+              <List.Icon />
+              List Item 1
+            </List.Item>
+            <List.Item>
+              <List.Icon />
+              List Item 1
+            </List.Item>
+          </List>
         </Layout.Column1>
         <Layout.Column2>
           <button>Click Me</button>
