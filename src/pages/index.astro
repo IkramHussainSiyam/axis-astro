@@ -1,9 +1,10 @@
 ---
+import Img from "$/components/media/img/img";
 import Container from "$/components/structure/container/container";
+import HStack from "$/components/structure/h-stack/h-stack";
 import Layout from "$/components/structure/layout/layout";
 import Section from "$/components/structure/section/section";
 import Eyebrow from "$/components/typography/eyebrow/eyebrow";
-import List from "$/components/typography/list/list";
 import Text from "$/components/typography/text/text";
 import BaseLayout from "../layouts/BaseLayout.astro";
 ---
@@ -14,7 +15,7 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 >
   <Section>
     <Container>
-      <Layout variant="content-apart">
+      <Layout>
         <Layout.Column1>
           <Eyebrow>Welcome to My Astro Site</Eyebrow>
           <Text tag="h1" textStyle="h1" maxWidth={16}>
@@ -26,19 +27,13 @@ import BaseLayout from "../layouts/BaseLayout.astro";
             officia corrupti blanditiis asperiores sequi ducimus odio quibusdam
             at.
           </Text>
-          <List>
-            <List.Item>
-              <List.Icon />
-              List Item 1
-            </List.Item>
-            <List.Item>
-              <List.Icon />
-              List Item 1
-            </List.Item>
-          </List>
+          <HStack variant="button-wrap">
+            <button>Get Started</button>
+            <button>Instant Quote</button>
+          </HStack>
         </Layout.Column1>
         <Layout.Column2>
-          <button>Click Me</button>
+          <Img src="/test.png" alt="A romantic coupole" />
         </Layout.Column2>
       </Layout>
     </Container>

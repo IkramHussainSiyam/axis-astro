@@ -226,8 +226,6 @@
   /* --- Color Swatch  */
   /* -------------------------- */
 
-  --clr-transparent: transparent;
-
   --clr-light: #fcfcfc;
   --clr-light-o10: color-mix(in oklch, var(--clr-light) 10%, transparent);
 
