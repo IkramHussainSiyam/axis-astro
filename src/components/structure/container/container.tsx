@@ -8,14 +8,14 @@ type Props<T extends TTag = "div"> = PolymorphicProps<
   T,
   {
     hidden?: boolean;
-    type?: "main" | "full";
+    type?: "main" | "full" | "article";
     rowGap?: "inherit" | "none" | TGeneralSpace;
   }
 >;
 
 /**
  * @param hidden `true | false`.
- * @param type `"main" | "full"`.
+ * @param type `"main" | "full" | "article"`.
  * @param rowGap `"inherit" | "none" | "1" - "10"`.
  * @param tag `"div" | "hgroup" | "header" | "footer"`.
  */
@@ -54,8 +54,9 @@ export default function Container<T extends TTag = "div">({
     <Tag
       className={clsx(
         {
-          container: type === "main", // included if isActive is true
+          container: type === "main",
           "container-full": type === "full",
+          "container-article": type === "article",
         },
         className,
       )}

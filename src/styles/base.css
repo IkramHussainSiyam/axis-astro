@@ -15,7 +15,7 @@
 
   --site-width: calc(100% - var(--site-margin) * 2);
   --mw-main: var(--view-max);
-  --mw-article: 90ch;
+  --mw-article: 100ch;
   --mw-full: 100%;
 
   /* -------------------------- */

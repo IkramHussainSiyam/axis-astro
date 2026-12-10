@@ -1,5 +1,6 @@
 @layer components {
   .container,
+  .container-article,
   .container-full {
     --_row-gap: var(--sp-10);
 
@@ -12,6 +13,9 @@
     margin-inline: auto;
 
     position: relative;
+  }
+  .container-article {
+    max-inline-size: var(--mw-article);
   }
   .container-full {
     max-inline-size: none;

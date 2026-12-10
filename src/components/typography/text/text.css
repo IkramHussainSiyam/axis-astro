@@ -5,7 +5,7 @@
     inline-size: 100%;
     max-inline-size: var(--_mw);
 
-    &.has-highlight strong {
+    &.highlight-bold strong {
       font-weight: inherit;
       color: var(--text-highlight);
     }

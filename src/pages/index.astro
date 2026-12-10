@@ -1,10 +1,6 @@
 ---
 import Container from "$/components/structure/container/container";
-import ContentWrap from "$/components/structure/content-wrap/content-wrap";
-import HStack from "$/components/structure/h-stack/h-stack";
 import Section from "$/components/structure/section/section";
-import Eyebrow from "$/components/typography/eyebrow/eyebrow";
-import Text from "$/components/typography/text/text";
 import BaseLayout from "../layouts/BaseLayout.astro";
 ---
 
@@ -13,28 +9,7 @@ import BaseLayout from "../layouts/BaseLayout.astro";
   description="Discover Axis, a state-of-the-art flexible Webflow framework designed to build clean, scalable, and fully responsive websites with modular components and best practices."
 >
   <Section>
-    <Container>
-      <ContentWrap>
-        <Eyebrow text="Welcome to Axis" />
-        <Text tag="h1" textStyle="h1" maxWidth={16} highlightBold>
-          Lorem ipsum dolor sit adipisicing elit.
-        </Text>
-        <Text tag="p" textStyle="md" maxWidth={65}>
-          Lorem ipsum, dolor sit amet consectetur adipisicing elit. Repellendus
-          dicta nostrum ducimus dolorem sed explicabo excepturi consequuntur
-          quibusdam aspernatur repudiandae quaerat perferendis numquam velit
-          totam, odit ad eaque veritatis itaque?
-        </Text>
-        <HStack variant="button-wrap">
-          <a href="/docs" class="btn btn-primary">
-            Get Started
-          </a>
-          <a href="/docs" class="btn btn-secondary">
-            Learn More
-          </a>
-        </HStack>
-      </ContentWrap>
-    </Container>
+    <Container />
   </Section>
 </BaseLayout>
 

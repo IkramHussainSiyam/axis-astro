@@ -77,7 +77,7 @@ export default function Text<T extends TTags = "p">({
       className={clsx(
         "text",
         {
-          "has-highlight": highlightBold,
+          "highlight-bold": highlightBold,
         },
         className,
       )}
