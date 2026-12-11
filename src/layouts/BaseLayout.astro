@@ -23,16 +23,10 @@ const {
   title,
   description,
 
-  ogImage = "/og-image-primary.webp",
+  ogImage = "/og-image.webp",
   ogType = "website",
 
-  schema = {
-    "@context": "https://schema.org",
-    "@type": "WebSite",
-    name: title,
-    description: description,
-    url: Astro.url.href,
-  },
+  schema,
 
   publishedTime,
   modifiedTime,
@@ -42,10 +36,21 @@ const {
   lang = "en",
 } = Astro.props;
 
-// Build canonical URL from Astro's configured site URL.
 const siteURL = Astro.site ?? Astro.url;
-const canonicalURL = canonical ? new URL(canonical, siteURL) : Astro.url;
+const canonicalURL = canonical
+  ? new URL(canonical, siteURL)
+  : new URL(Astro.url.pathname, siteURL);
 const ogImageURL = new URL(ogImage, siteURL);
+const structuredData =
+  schema === undefined
+    ? {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        name: title,
+        description,
+        url: canonicalURL.href,
+      }
+    : schema;
 ---
 
 <html {lang}>
@@ -71,17 +76,15 @@ const ogImageURL = new URL(ogImage, siteURL);
 
     <!-- Twitter / X -->
     <meta name="twitter:card" content="summary_large_image" />
-
     <meta name="twitter:title" content={title} />
     <meta name="twitter:description" content={description} />
-
     <meta name="twitter:image" content={ogImageURL} />
 
     <!-- Structured data -->
-    {schema && (
+    {structuredData && (
       <script
         type="application/ld+json"
-        set:html={JSON.stringify(schema)}
+        set:html={JSON.stringify(structuredData)}
         is:inline
       />
     )}
@@ -96,19 +99,29 @@ const ogImageURL = new URL(ogImage, siteURL);
 
     <link rel="canonical" href={canonicalURL} />
 
-    {noindex && <meta name="robots" content="noindex, nofollow" />}
+    {noindex && (
+      <meta
+        name="robots"
+        content="noindex, nofollow"
+        data-sitemap-url={new URL(Astro.url.pathname, siteURL)}
+      />
+    )}
 
     <!-- Favicon -->
-    <link rel="icon" href="/favicon.svg" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/favicon.ico" sizes="any" />
 
     <slot name="head" />
   </head>
 
   <body>
+    <a class="skip-link" href="#main-content">
+      Skip to content
+    </a>
     <div class="page-layout">
       <!-- <header>Header</header> -->
 
-      <main class="page-main">
+      <main id="main-content" class="page-main">
         <slot />
       </main>
 
@@ -116,3 +129,20 @@ const ogImageURL = new URL(ogImage, siteURL);
     </div>
   </body>
 </html>
+
+<style>
+  .skip-link {
+    position: fixed;
+    inset-block-start: 1rem;
+    inset-inline-start: 1rem;
+    z-index: 999;
+    transform: translateY(calc(-100% - 1rem));
+    padding: 0.75rem 1rem;
+    background: var(--bg-1);
+    color: var(--text-1);
+  }
+
+  .skip-link:focus {
+    transform: translateY(0);
+  }
+</style>
