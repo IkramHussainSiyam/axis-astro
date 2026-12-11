@@ -96,8 +96,8 @@
   /* --- Font Family  */
   /* -------------------------- */
 
-  --ff-primary: "Arial", sans-serif;
-  --ff-secondary: "Futura", sans-serif;
+  --ff-primary: var(--font-montserrat), sans-serif;
+  --ff-secondary: var(--font-ptserif), sans-serif;
 
   /* -------------------------- */
   /* --- Font Weight  */
@@ -497,6 +497,14 @@ svg {
 body {
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+
+  font-size: var(--ts-md-fs);
+  font-family: var(--ts-md-ff);
+  font-weight: var(--ts-md-fw);
+  line-height: var(--ts-md-lh);
+  text-transform: var(--ts-md-tt);
+  text-wrap: var(--ts-md-tw);
+  letter-spacing: var(--ts-md-ls);
 
   background-color: var(--bg-1);
   color: var(--text-1);

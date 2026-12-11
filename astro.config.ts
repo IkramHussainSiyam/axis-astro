@@ -1,4 +1,4 @@
-import { defineConfig } from "astro/config";
+import { defineConfig, fontProviders } from "astro/config";
 import { createNoindexSitemapFilter } from "./config.helper";
 
 import react from "@astrojs/react";
@@ -13,5 +13,56 @@ export default defineConfig({
     react(),
     noindexSitemapFilter.integration,
     sitemap({ filter: noindexSitemapFilter.filter }),
+  ],
+  fonts: [
+    {
+      name: "Montserrat",
+      cssVariable: "--font-montserrat",
+      provider: fontProviders.local(),
+      options: {
+        variants: [
+          {
+            weight: 400,
+            style: "normal",
+            src: ["./src/assets/fonts/Montserrat-Regular.ttf"],
+          },
+          {
+            weight: 500,
+            style: "normal",
+            src: ["./src/assets/fonts/Montserrat-Medium.ttf"],
+          },
+          {
+            weight: 600,
+            style: "normal",
+            src: ["./src/assets/fonts/Montserrat-SemiBold.ttf"],
+          },
+          {
+            weight: 700,
+            style: "normal",
+            src: ["./src/assets/fonts/Montserrat-Bold.ttf"],
+          },
+        ],
+      },
+    },
+
+    {
+      name: "PTSerif",
+      cssVariable: "--font-ptserif",
+      provider: fontProviders.local(),
+      options: {
+        variants: [
+          {
+            weight: 400,
+            style: "normal",
+            src: ["./src/assets/fonts/PTSerif-Regular.ttf"],
+          },
+          {
+            weight: 700,
+            style: "normal",
+            src: ["./src/assets/fonts/PTSerif-Bold.ttf"],
+          },
+        ],
+      },
+    },
   ],
 });

@@ -1,6 +1,7 @@
 ---
 import appStyles from "$/styles/_styles.css?url";
 import type { Theme } from "$/utils/types";
+import { Font } from "astro:assets";
 
 interface Props {
   theme?: Theme;
@@ -123,6 +124,10 @@ const structuredData =
     <!-- Favicon -->
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="icon" href="/favicon.ico" sizes="any" />
+
+    <!-- Fonts -->
+    <Font cssVariable="--font-montserrat" preload />
+    <Font cssVariable="--font-ptserif" preload />
 
     <slot name="head" />
   </head>
