@@ -58,6 +58,8 @@
   --sp-9: fluid(3rem, 2.5rem);
   --sp-10: fluid(4rem, 3.5rem);
 
+  --text-trim: trim-both cap alphabetic;
+
   /* -------------------------- */
   /* --- Font Size  */
   /* -------------------------- */

@@ -6,7 +6,6 @@ import Layout from "$/components/structure/layout/layout";
 import Section from "$/components/structure/section/section";
 import Eyebrow from "$/components/typography/eyebrow/eyebrow";
 import Text from "$/components/typography/text/text";
-import Avatar from "$/components/ui/avatar/avatar";
 import Button from "$/components/ui/button/button";
 import { getImage } from "astro:assets";
 import { Presentation } from "lucide-react";
@@ -26,14 +25,6 @@ const optCoupleImage = await getImage({
 >
   <Section>
     <Container>
-      <Avatar variant="small-align-center">
-        <Avatar.Image />
-        <Avatar.Content>
-          <Avatar.Title>Ikram Hussain Siyam</Avatar.Title>
-          <Avatar.Description>Software Developer</Avatar.Description>
-        </Avatar.Content>
-      </Avatar>
-
       <Layout>
         <Layout.Column1>
           <Eyebrow>Welcome to My Astro Site</Eyebrow>

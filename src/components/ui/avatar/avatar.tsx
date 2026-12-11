@@ -13,7 +13,7 @@ type Props = ComponentPropsWithRef<"div"> & {
 };
 
 /**
- * @props `variant` `radius` `image` `title` `description` `hideImage` `hideContent` `hidden`
+ * @props `variant` `hidden`
  */
 export default function Avatar({
   variant = "default",
