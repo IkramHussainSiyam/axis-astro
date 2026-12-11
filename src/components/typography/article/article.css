@@ -135,7 +135,7 @@
       font-family: inherit;
       font-size: 0.85em;
       font-weight: var(--fw-primary-medium);
-      border: 0.0625rem solid var(--border);
+      border: 0.0625rem solid var(--border-1);
       border-block-end-width: 0.125rem;
       border-radius: 0.25em;
       padding: 0.0625em 0.35em;
@@ -182,7 +182,7 @@
 
     :where(hr) {
       border: 0;
-      border-block-start: 0.0625rem solid var(--border);
+      border-block-start: 0.0625rem solid var(--border-1);
 
       margin-block-start: calc(var(--_flow) * 1.75);
       margin-block-end: var(--_flow);
@@ -235,7 +235,7 @@
       font-variant-numeric: tabular-nums;
       border-collapse: separate;
       border-spacing: 0;
-      border-block-end: 0.0625rem solid var(--border);
+      border-block-end: 0.0625rem solid var(--border-1);
       margin-block-end: 1em;
 
       overflow-x: auto;
@@ -251,7 +251,7 @@
       padding: 0.75em 1em;
       text-align: start;
       vertical-align: top;
-      border-block-start: 0.0625rem solid var(--border);
+      border-block-start: 0.0625rem solid var(--border-1);
     }
     :where(tbody th, tfoot th) {
       font-weight: var(--fw-primary-medium);

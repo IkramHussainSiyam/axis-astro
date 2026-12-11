@@ -14,25 +14,25 @@
 }
 
 .bg-color-1 {
-  background-color: var(--background-1);
+  background-color: var(--bg-1);
 }
 .bg-color-2 {
-  background-color: var(--background-2);
+  background-color: var(--bg-2);
 }
 .bg-color-3 {
-  background-color: var(--background-3);
+  background-color: var(--bg-3);
 }
 .bg-color-skeleton {
-  background-color: var(--background-skeleton);
+  background-color: var(--bg-skeleton);
 }
 
 /* ---------- Border ---------- */
 
-.border-main {
-  border: var(--border-size-main) solid var(--border);
+.border-sm {
+  border: var(--border-size-sm) solid var(--border-1);
 }
 .border-md {
-  border: var(--border-size-md) solid var(--border);
+  border: var(--border-size-md) solid var(--border-1);
 }
 
 .radius-none {
@@ -46,6 +46,9 @@
 }
 .radius-md {
   border-radius: var(--radius-md);
+}
+.radius-lg {
+  border-radius: var(--radius-lg);
 }
 .radius-round {
   border-radius: var(--radius-round);
@@ -347,6 +350,10 @@
   }
 }
 
+.text-trim {
+  text-box: var(--text-trim);
+}
+
 /* ---------- Gap ---------- */
 
 .gap-inherit {
@@ -529,17 +536,26 @@
 
 /* ---------- Text Wrap ---------- */
 
-.tw-normal {
+.tw-default {
   text-wrap: wrap;
-}
-.tw-nowrap {
-  text-wrap: nowrap;
 }
 .tw-balance {
   text-wrap: balance;
 }
 .tw-pretty {
   text-wrap: pretty;
+}
+
+/* ---------- Text Wrap ---------- */
+
+.ls-tight {
+  letter-spacing: var(--ls-tight);
+}
+.ls-normal {
+  letter-spacing: var(--ls-normal);
+}
+.ls-loose {
+  letter-spacing: var(--ls-loose);
 }
 
 /* ---------- Flexbox ---------- */
@@ -720,29 +736,26 @@
 
 /* ---------- Z Index ---------- */
 
-.z-neg-1 {
-  z-index: var(--z-neg-1);
+.z-below {
+  z-index: var(--z-below);
 }
-.z-10 {
-  z-index: var(--z-10);
+.z-raised {
+  z-index: var(--z-raised);
 }
-.z-50 {
-  z-index: var(--z-50);
+.z-sticky {
+  z-index: var(--z-sticky);
 }
-.z-100 {
-  z-index: var(--z-100);
+.z-overlay {
+  z-index: var(--z-overlay);
 }
-.z-200 {
-  z-index: var(--z-200);
+.z-dropdown {
+  z-index: var(--z-dropdown);
 }
-.z-300 {
-  z-index: var(--z-300);
+.z-modal {
+  z-index: var(--z-modal);
 }
-.z-400 {
-  z-index: var(--z-400);
-}
-.z-500 {
-  z-index: var(--z-500);
+.z-toast {
+  z-index: var(--z-toast);
 }
 .z-top {
   z-index: var(--z-top);

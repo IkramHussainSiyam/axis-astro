@@ -280,7 +280,7 @@
   --text-3: color-mix(in oklch, var(--text-1) 50%, var(--bg-1));
   --text-highlight: #f8aa0e;
 
-  --border: var(--clr-dark-o10);
+  --border-1: var(--clr-dark-o10);
 
   --selection-bg: color-mix(in srgb, var(--text-1), transparent 85%);
   --selection-text: currentColor;
@@ -335,7 +335,7 @@
   --text-3: color-mix(in oklch, var(--text-1) 50%, var(--bg-1));
   --text-highlight: var(--clr-brand);
 
-  --border: var(--clr-light-o10);
+  --border-1: var(--clr-light-o10);
 
   --selection-bg: color-mix(in srgb, var(--text-1), transparent 85%);
   --selection-text: currentColor;
@@ -390,7 +390,7 @@
   --text-3: color-mix(in oklch, var(--text-1) 50%, var(--bg-1));
   --text-highlight: var(--clr-light);
 
-  --border: var(--clr-brand-o10);
+  --border-1: var(--clr-brand-o10);
 
   --selection-bg: color-mix(in srgb, var(--text-1), transparent 85%);
   --selection-text: currentColor;
