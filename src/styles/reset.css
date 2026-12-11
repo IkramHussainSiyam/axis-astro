@@ -35,8 +35,8 @@ html,
 
 hr {
   block-size: 0;
-  color: color-mix(in srgb, currentcolor, transparent 80%);
-  border-block-start-width: 0.0625rem;
+  background-color: color-mix(in srgb, currentcolor, transparent 80%);
+  border: none;
 }
 
 abbr:where([title]) {

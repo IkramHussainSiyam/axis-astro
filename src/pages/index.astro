@@ -7,6 +7,7 @@ import Section from "$/components/structure/section/section";
 import Eyebrow from "$/components/typography/eyebrow/eyebrow";
 import Text from "$/components/typography/text/text";
 import Button from "$/components/ui/button/button";
+import Separator from "$/components/ui/separator/separator";
 import { getImage } from "astro:assets";
 import { Presentation } from "lucide-react";
 import coupleImage from "../assets/images/test.png";
@@ -31,6 +32,7 @@ const optCoupleImage = await getImage({
           <Text tag="h1" textStyle="h1" maxWidth={16}>
             Lorem ipsum dolor sit amet consectetur.
           </Text>
+
           <Text tag="p" textStyle="md" maxWidth={65}>
             Lorem ipsum dolor sit amet consectetur adipisicing elit. Aut veniam
             totam, nam aliquam quod minus! Aperiam libero, error magni ex sunt
@@ -42,6 +44,7 @@ const optCoupleImage = await getImage({
               Get Started
               <Button.Icon />
             </Button>
+            <Separator />
             <Button
               variant="secondary"
               href="https://youtube.com"
