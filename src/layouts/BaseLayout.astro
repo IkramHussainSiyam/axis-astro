@@ -1,4 +1,5 @@
 ---
+import SkipLink from "$/components/structure/skip-link/skip-link";
 import appStyles from "$/styles/_styles.css?url";
 import type { Theme } from "$/utils/types";
 import { Font } from "astro:assets";
@@ -133,9 +134,7 @@ const structuredData =
   </head>
 
   <body>
-    <a class="skip-link" href="#main-content">
-      Skip to content
-    </a>
+    <SkipLink />
 
     <div class="page-layout">
       <!-- <header>Header</header> -->
