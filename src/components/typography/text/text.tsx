@@ -1,5 +1,5 @@
 import { mapInlineStyles } from "$/utils";
-import type { PolymorphicProps } from "$/utils/types";
+import type { GeneralSpace, PolymorphicProps } from "$/utils/types";
 import clsx from "clsx";
 import type { ElementType } from "react";
 import "./text.css";
@@ -23,6 +23,7 @@ type Props<T extends ElementType = "p"> = PolymorphicProps<
     hidden?: boolean;
     textStyle: TextStyle;
     maxWidth: number;
+    margin?: "none" | GeneralSpace;
     highlightBold?: boolean;
   },
   true
@@ -40,6 +41,7 @@ export default function Text<T extends ElementType = "p">({
   tag,
   textStyle,
   maxWidth,
+  margin,
   highlightBold = false,
 
   className,
@@ -53,6 +55,7 @@ export default function Text<T extends ElementType = "p">({
   const style = mapInlineStyles(
     {
       "--_mw": maxWidth > 0 && `${maxWidth}ch`,
+      "--_margin": margin && (margin === "none" ? "0" : `var(--sp-${margin})`),
     },
     inlineStyle,
   );

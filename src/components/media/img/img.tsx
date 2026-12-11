@@ -16,7 +16,7 @@ type Variant =
   | "auto"
   | "cover";
 
-type Props = Omit<ComponentPropsWithRef<"img">, "src" | "alt"> & {
+export type ImgProps = Omit<ComponentPropsWithRef<"img">, "src" | "alt"> & {
   src: ComponentPropsWithRef<"img">["src"];
   alt: ComponentPropsWithRef<"img">["alt"];
   variant?: Variant;
@@ -47,7 +47,7 @@ export default function Img({
   style: inlineStyles,
 
   ...rest
-}: Props) {
+}: ImgProps) {
   const style = mapInlineStyles(
     {
       "--_radius": radius && `var(--radius-${radius})`,
