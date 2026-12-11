@@ -1,4 +1,4 @@
-import Button from "$/components/ui/button/button";
+import "./skip-link.css";
 
 interface Props {
   /** Set to `false` to omit the component. */
@@ -19,8 +19,8 @@ export default function SkipLink({
   }
 
   return (
-    <Button tag="a" href={`#${target}`} className="skip-link">
+    <a href={`#${target}`} className="skip-link">
       {label}
-    </Button>
+    </a>
   );
 }
