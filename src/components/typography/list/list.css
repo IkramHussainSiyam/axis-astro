@@ -15,8 +15,9 @@
     display: flex;
     align-items: center;
     column-gap: var(--_col-gap);
+    text-box: var(--text-trim);
   }
 
-  .list-icon {
-  }
+  /* .list-icon {
+  } */
 }

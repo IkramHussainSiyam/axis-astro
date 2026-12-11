@@ -13,6 +13,7 @@
 
     font-size: 1rem;
     line-height: 100%;
+    text-box: var(--text-trim);
 
     border: 1px solid transparent;
     border-radius: var(--radius-round);

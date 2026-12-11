@@ -10,5 +10,6 @@
     background-color: var(--text-1);
     color: var(--bg-1);
     border-radius: var(--radius-round);
+    text-box: var(--text-trim);
   }
 }
