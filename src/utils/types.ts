@@ -22,6 +22,8 @@ export type ScreenSizes<T extends unknown> = {
 
 export type RadiusSizes = "sm" | "md" | "lg" | "round";
 
+export type Theme = "light" | "dark" | "brand";
+
 export type PolymorphicProps<
   Tag extends ElementType,
   OwnProps extends object = Record<never, never>,

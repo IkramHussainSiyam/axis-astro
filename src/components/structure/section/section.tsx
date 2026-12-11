@@ -1,11 +1,15 @@
 import { mapInlineStyles } from "$/utils";
-import { type GeneralSpace, type SectionSpace } from "$/utils/types";
+import {
+  type GeneralSpace,
+  type SectionSpace,
+  type Theme,
+} from "$/utils/types";
 import clsx from "clsx";
 import type { ComponentPropsWithRef } from "react";
 import "./section.css";
 
 type Props = ComponentPropsWithRef<"section"> & {
-  theme?: "light" | "dark" | "brand";
+  theme?: Theme;
   spaceTop?: SectionSpace;
   spaceBottom?: SectionSpace;
   fullHeight?: boolean;

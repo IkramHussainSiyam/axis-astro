@@ -1,7 +1,14 @@
 ---
 import appStyles from "$/styles/_styles.css?url";
+import type { Theme } from "$/utils/types";
 
 interface Props {
+  theme?: Theme;
+
+  // -----------------------------
+  //  SEO
+  // -----------------------------
+
   title: string;
   description: string;
 
@@ -20,6 +27,12 @@ interface Props {
 }
 
 const {
+  theme,
+
+  // -----------------------------
+  //  SEO
+  // -----------------------------
+
   title,
   description,
 
@@ -53,7 +66,7 @@ const structuredData =
     : schema;
 ---
 
-<html {lang}>
+<html {lang} data-theme={theme}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -118,10 +131,11 @@ const structuredData =
     <a class="skip-link" href="#main-content">
       Skip to content
     </a>
+
     <div class="page-layout">
       <!-- <header>Header</header> -->
 
-      <main id="main-content" class="page-main">
+      <main class="page-main" id="main">
         <slot />
       </main>
 
@@ -129,20 +143,3 @@ const structuredData =
     </div>
   </body>
 </html>
-
-<style>
-  .skip-link {
-    position: fixed;
-    inset-block-start: 1rem;
-    inset-inline-start: 1rem;
-    z-index: 999;
-    transform: translateY(calc(-100% - 1rem));
-    padding: 0.75rem 1rem;
-    background: var(--bg-1);
-    color: var(--text-1);
-  }
-
-  .skip-link:focus {
-    transform: translateY(0);
-  }
-</style>
