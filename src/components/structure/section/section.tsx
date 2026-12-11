@@ -5,29 +5,24 @@ import type { ComponentPropsWithRef } from "react";
 import "./section.css";
 
 type Props = ComponentPropsWithRef<"section"> & {
-  hidden?: boolean;
   theme?: "light" | "dark" | "brand";
   spaceTop?: SectionSpace;
   spaceBottom?: SectionSpace;
   fullHeight?: boolean;
   rowGap?: "inherit" | "none" | GeneralSpace;
+  hidden?: boolean;
 };
 
 /**
- * @param hidden `true | false`.
- * @param theme `"light" | "dark" | "brand"`.
- * @param spaceTop `"none" | "sm" | "md" | "lg" | "nav"`.
- * @param spaceBottom `"none" | "sm" | "md" | "lg" | "nav"`.
- * @param fullHeight `true | false`.
- * @param rowGap `"inherit" | "none" | "1" - "10"`.
+ * @props `theme` `spaceTop` `spaceBottom` `fullHeight` `rowGap` `hidden`
  */
 export default function Section({
-  hidden = false,
   theme,
   spaceTop,
   spaceBottom,
   fullHeight = false,
   rowGap,
+  hidden = false,
 
   className,
   style: inlineStyles,

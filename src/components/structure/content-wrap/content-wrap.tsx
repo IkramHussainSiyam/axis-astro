@@ -9,20 +9,18 @@ type Alignment = "inherit" | "start" | "center" | "end";
 type Props<T extends ElementType = "div"> = PolymorphicProps<
   T,
   {
-    hidden?: boolean;
     alignment?: ScreenSizes<Alignment>;
+    hidden?: boolean;
   }
 >;
 
 /**
- * @param hidden `true | false`.
- * @param alignment `"inherit" | "start" | "center" | "end"`.
- * @param tag `"div" | "hgroup" | "header" | "footer"`.
+ * @props `alignment` `tag` `hidden`
  */
 export default function ContentWrap<T extends ElementType = "div">({
-  hidden = false,
   alignment,
   tag,
+  hidden = false,
 
   children,
   className,

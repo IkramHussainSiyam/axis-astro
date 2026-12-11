@@ -11,8 +11,7 @@ type Props<T extends ElementType = "p"> = PolymorphicProps<
 >;
 
 /**
- * @param hidden `true | false`.
- * @param tag `string` HTML tag name.
+ * @props `variant` `tag`
  */
 export default function Eyebrow<T extends ElementType = "p">({
   hidden = false,

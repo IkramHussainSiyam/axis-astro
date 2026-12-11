@@ -27,13 +27,16 @@ type Props<T extends ElementType = "div"> = PolymorphicProps<
   } & (ColumnsProps | AutoFitProps)
 >;
 
+/**
+ * @props `variant` `colsWidth` `maxCols` `colCount` `tag` `hidden`
+ */
 export default function Grid<T extends ElementType = "div">({
-  hidden = false,
   variant,
   colsWidth,
   maxCols,
   colCount,
   tag,
+  hidden = false,
 
   children,
   className,

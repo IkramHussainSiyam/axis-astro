@@ -7,23 +7,20 @@ import "./container.css";
 type Props<T extends ElementType = "div"> = PolymorphicProps<
   T,
   {
-    hidden?: boolean;
     type?: "main" | "full" | "article";
     rowGap?: "inherit" | "none" | GeneralSpace;
+    hidden?: boolean;
   }
 >;
 
 /**
- * @param hidden `true | false`.
- * @param type `"main" | "full" | "article"`.
- * @param rowGap `"inherit" | "none" | "1" - "10"`.
- * @param tag `string` HTML Tag.
+ * @props `type` `rowGap` `tag` `hidden`
  */
 export default function Container<T extends ElementType = "div">({
-  hidden = false,
   type = "main",
   rowGap,
   tag,
+  hidden = false,
 
   className,
   children,

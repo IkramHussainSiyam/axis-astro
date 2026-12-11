@@ -6,19 +6,18 @@ import "./h-stack.css";
 type Props<T extends ElementType = "div"> = PolymorphicProps<
   T,
   {
-    hidden?: boolean;
     variant?: "default" | "button-wrap" | "button-wrap-full-sm";
+    hidden?: boolean;
   }
 >;
 
 /**
- * @param hidden `true | false`.
- * @param tag `"div" | "...Any HTML Tag"`.
+ * @props `variant` `tag` `hidden`
  */
 export default function HStack<T extends ElementType = "div">({
-  hidden = false,
   variant = "default",
   tag,
+  hidden = false,
 
   children,
   className,

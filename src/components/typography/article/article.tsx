@@ -10,10 +10,13 @@ type Props<T extends AllowedTags = "article"> = PolymorphicProps<
   }
 >;
 
+/**
+ * @props `tag` `hidden`
+ */
 export default function Article({
+  tag,
   hidden = false,
 
-  tag,
   className,
   children,
 

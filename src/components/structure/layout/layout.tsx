@@ -4,7 +4,6 @@ import type { ComponentPropsWithRef, ElementType } from "react";
 import "./layout.css";
 
 type LayoutProps = {
-  hidden?: boolean;
   variant?:
     | "stacked"
     | "stacked-center"
@@ -13,15 +12,15 @@ type LayoutProps = {
     | "columns-center"
     | "columns-reverse-center"
     | "content-apart";
+  hidden?: boolean;
 } & ComponentPropsWithRef<"div">;
 
 /**
- * @param hidden `true | false`.
- * @param variant `"stacked" | "stacked-center" | "columns" | "columns-reverse" | "columns-center" | "columns-reverse-center" | "content-apart"`.
+ * @props `variant` `hidden`
  */
 export default function Layout({
-  hidden = false,
   variant = "stacked",
+  hidden = false,
 
   className,
   children,
@@ -52,8 +51,7 @@ type LayoutCol1Props<T extends ElementType = "div"> = PolymorphicProps<
 >;
 
 /**
- * @param hidden `true | false`.
- * @param tag `string` HTML Tag".
+ * @props `variant` `tag`
  */
 Layout.Column1 = function LayoutColumn1<T extends ElementType = "div">({
   hidden,
@@ -81,6 +79,9 @@ type LayoutCol2Props = {
   hidden?: boolean;
 } & ComponentPropsWithRef<"div">;
 
+/**
+ * @props `variant` `tag`
+ */
 Layout.Column2 = function LayoutColumn2({
   hidden,
 

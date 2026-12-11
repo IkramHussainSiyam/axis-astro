@@ -20,29 +20,25 @@ type TextStyle =
 type Props<T extends ElementType = "p"> = PolymorphicProps<
   T,
   {
-    hidden?: boolean;
     textStyle: TextStyle;
     maxWidth: number;
     margin?: "none" | GeneralSpace;
     highlightBold?: boolean;
+    hidden?: boolean;
   },
   true
 >;
 
 /**
- * @param hidden `true | false`.
- * @param textStyle `"inherit" | "lg" | "md" | "sm" | "display" | "h1" | "h2" | "h3" | "h4" | "h5" | "h6"`.
- * @param maxWidth `number` calculated in ch units.
- * @param highlightBold `true | false`.
- * @param tag `string` HTML tag name.
+ * @props `tag` `textStyle` `maxWidth` `margin` `highlightBold` `hidden`
  */
 export default function Text<T extends ElementType = "p">({
-  hidden = false,
   tag,
   textStyle,
   maxWidth,
   margin,
   highlightBold = false,
+  hidden = false,
 
   className,
   children,
