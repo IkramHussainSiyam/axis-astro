@@ -1,17 +1,21 @@
-import Tabs from "./interactive/tabs/tabs";
+import Slider from "./interactive/slider/slider";
 
 export default function ExampleTabs() {
   return (
-    <Tabs defaultValue={"tab-1"}>
-      <Tabs.List>
-        <Tabs.Trigger value={"tab-1"}>Tab 1</Tabs.Trigger>
-        <Tabs.Trigger value={"tab-2"}>Tab 2</Tabs.Trigger>
-        <Tabs.Trigger value={"tab-3"}>Tab 3</Tabs.Trigger>
-      </Tabs.List>
+    <Slider slidesPerView={{ base: 3, lg: 3, md: 2, sm: 1 }}>
+      <Slider.Track>
+        <Slider.Slide>Slide 1</Slider.Slide>
+        <Slider.Slide>Slide 2</Slider.Slide>
+        <Slider.Slide>Slide 3</Slider.Slide>
+        <Slider.Slide>Slide 4</Slider.Slide>
+        <Slider.Slide>Slide 5</Slider.Slide>
+      </Slider.Track>
 
-      <Tabs.Content value="tab-1">Tabs Content 1</Tabs.Content>
-      <Tabs.Content value="tab-2">Tabs Content 2</Tabs.Content>
-      <Tabs.Content value="tab-3">Tabs Content 3</Tabs.Content>
-    </Tabs>
+      <div className="slider-controls">
+        <Slider.Prev />
+        <Slider.Dots />
+        <Slider.Next />
+      </div>
+    </Slider>
   );
 }
