@@ -58,5 +58,38 @@ const optCoupleImage = await getImage({
         />
       </Layout.Column2>
     </Layout>
+
+    <Layout variant="columns">
+      <Layout.Column1>
+        <Eyebrow>Welcome to My Astro Site</Eyebrow>
+        <Text tag="h1" textStyle="h1" maxWidth={18}>
+          Lorem ipsum dolor sit amet consectetur.
+        </Text>
+
+        <Text tag="p" textStyle="md" maxWidth={65}>
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Aut veniam
+          totam, nam aliquam quod minus! Aperiam libero, error magni ex sunt
+          officia corrupti blanditiis asperiores sequi ducimus odio quibusdam
+          at.
+        </Text>
+        <HStack variant="button-wrap">
+          <Button href="/contact">
+            Get Started
+            <Button.Icon />
+          </Button>
+          <Button
+            variant="secondary"
+            href="https://youtube.com"
+            target="_blank"
+          >
+            <Button.Icon>
+              <Presentation />
+            </Button.Icon>
+            Instant Quote
+          </Button>
+        </HStack>
+      </Layout.Column1>
+      <Layout.Column2><!-- Tests here... --></Layout.Column2>
+    </Layout>
   </Container>
 </Section>
