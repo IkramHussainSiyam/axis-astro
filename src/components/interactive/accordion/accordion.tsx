@@ -36,6 +36,9 @@ type AccordionItemProps = Omit<ComponentPropsWithRef<"details">, "children"> & {
   children: ReactNode;
 };
 
+/**
+ * @props `title` `hidden`
+ */
 Accordion.Item = function AccordionItem({
   title,
   hidden,
