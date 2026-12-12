@@ -6,7 +6,6 @@ import { Font } from "astro:assets";
 
 interface Props {
   theme?: Theme;
-  skipToMain?: boolean;
 
   // -----------------------------
   //  SEO
@@ -31,7 +30,6 @@ interface Props {
 
 const {
   theme,
-  skipToMain = false,
 
   // -----------------------------
   //  SEO
@@ -129,14 +127,14 @@ const structuredData =
     <link rel="icon" href="/favicon.ico" sizes="any" />
 
     <!-- Fonts -->
-    <Font cssVariable="--font-montserrat" preload />
-    <Font cssVariable="--font-ptserif" preload />
+    <Font cssVariable="--font-body" preload />
+    <Font cssVariable="--font-heading" preload />
 
     <slot name="head" />
   </head>
 
   <body>
-    {skipToMain && <SkipLink />}
+    <SkipLink />
 
     <div class="page-layout">
       <!-- <header>Header</header> -->

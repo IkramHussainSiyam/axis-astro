@@ -17,7 +17,7 @@ export default defineConfig({
   fonts: [
     {
       name: "Montserrat",
-      cssVariable: "--font-montserrat",
+      cssVariable: "--font-body",
       provider: fontProviders.local(),
       options: {
         variants: [
@@ -47,7 +47,7 @@ export default defineConfig({
 
     {
       name: "PTSerif",
-      cssVariable: "--font-ptserif",
+      cssVariable: "--font-heading",
       provider: fontProviders.local(),
       options: {
         variants: [

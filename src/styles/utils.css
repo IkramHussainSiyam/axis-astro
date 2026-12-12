@@ -481,11 +481,11 @@
 
 /* ---------- Font Family ---------- */
 
-.ff-primary {
-  font-family: var(--ff-primary);
+.ff-body {
+  font-family: var(--ff-body);
 }
-.ff-secondary {
-  font-family: var(--ff-secondary);
+.ff-heading {
+  font-family: var(--ff-heading);
 }
 
 /* ---------- Font Weight ---------- */

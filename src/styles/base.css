@@ -96,8 +96,8 @@
   /* --- Font Family  */
   /* -------------------------- */
 
-  --ff-primary: var(--font-montserrat), sans-serif;
-  --ff-secondary: var(--font-ptserif), sans-serif;
+  --ff-body: var(--font-body);
+  --ff-heading: var(--font-heading);
 
   /* -------------------------- */
   /* --- Font Weight  */
@@ -117,7 +117,7 @@
   /* ---------- LG ---------- */
 
   --ts-lg-fs: var(--fs-lg);
-  --ts-lg-ff: var(--ff-primary);
+  --ts-lg-ff: var(--ff-body);
   --ts-lg-fw: var(--fw-primary-regular);
   --ts-lg-lh: var(--lh-xl);
   --ts-lg-tt: normal;
@@ -128,7 +128,7 @@
   /* ---------- MD ---------- */
 
   --ts-md-fs: var(--fs-md);
-  --ts-md-ff: var(--ff-primary);
+  --ts-md-ff: var(--ff-body);
   --ts-md-fw: var(--fw-primary-regular);
   --ts-md-lh: var(--lh-xl);
   --ts-md-tt: normal;
@@ -139,7 +139,7 @@
   /* ---------- SM ---------- */
 
   --ts-sm-fs: var(--fs-sm);
-  --ts-sm-ff: var(--ff-primary);
+  --ts-sm-ff: var(--ff-body);
   --ts-sm-fw: var(--fw-primary-regular);
   --ts-sm-lh: var(--lh-xl);
   --ts-sm-tt: normal;
@@ -150,7 +150,7 @@
   /* ---------- Display ---------- */
 
   --ts-display-fs: var(--fs-display);
-  --ts-display-ff: var(--ff-secondary);
+  --ts-display-ff: var(--ff-heading);
   --ts-display-fw: var(--fw-secondary-regular);
   --ts-display-lh: var(--lh-sm);
   --ts-display-tt: normal;
@@ -161,7 +161,7 @@
   /* ---------- H1 ---------- */
 
   --ts-h1-fs: var(--fs-h1);
-  --ts-h1-ff: var(--ff-secondary);
+  --ts-h1-ff: var(--ff-heading);
   --ts-h1-fw: var(--fw-secondary-regular);
   --ts-h1-lh: var(--lh-sm);
   --ts-h1-tt: normal;
@@ -172,7 +172,7 @@
   /* ---------- H2 ---------- */
 
   --ts-h2-fs: var(--fs-h2);
-  --ts-h2-ff: var(--ff-secondary);
+  --ts-h2-ff: var(--ff-heading);
   --ts-h2-fw: var(--fw-secondary-regular);
   --ts-h2-lh: var(--lh-sm);
   --ts-h2-tt: normal;
@@ -183,7 +183,7 @@
   /* ---------- H3 ---------- */
 
   --ts-h3-fs: var(--fs-h3);
-  --ts-h3-ff: var(--ff-secondary);
+  --ts-h3-ff: var(--ff-heading);
   --ts-h3-fw: var(--fw-secondary-regular);
   --ts-h3-lh: var(--lh-sm);
   --ts-h3-tt: normal;
@@ -194,7 +194,7 @@
   /* ---------- H4 ---------- */
 
   --ts-h4-fs: var(--fs-h4);
-  --ts-h4-ff: var(--ff-secondary);
+  --ts-h4-ff: var(--ff-heading);
   --ts-h4-fw: var(--fw-secondary-regular);
   --ts-h4-lh: var(--lh-md);
   --ts-h4-tt: normal;
@@ -205,7 +205,7 @@
   /* ---------- H5 ---------- */
 
   --ts-h5-fs: var(--fs-h5);
-  --ts-h5-ff: var(--ff-secondary);
+  --ts-h5-ff: var(--ff-heading);
   --ts-h5-fw: var(--fw-secondary-regular);
   --ts-h5-lh: var(--lh-lg);
   --ts-h5-tt: normal;
@@ -216,7 +216,7 @@
   /* ---------- H6 ---------- */
 
   --ts-h6-fs: var(--fs-h6);
-  --ts-h6-ff: var(--ff-secondary);
+  --ts-h6-ff: var(--ff-heading);
   --ts-h6-fw: var(--fw-secondary-regular);
   --ts-h6-lh: var(--lh-lg);
   --ts-h6-tt: normal;

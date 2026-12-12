@@ -1,7 +1,7 @@
 @layer compositions {
   .article {
-    --_font-body: var(--ff-primary);
-    --_font-heading: var(--ff-secondary);
+    --_font-body: var(--ff-body);
+    --_font-heading: var(--ff-heading);
     --_font-mono: "Menlo", monospace;
     --_flow: 1.5em;
 
