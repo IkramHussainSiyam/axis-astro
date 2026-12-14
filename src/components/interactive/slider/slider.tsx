@@ -26,9 +26,9 @@ type SlidesPerViewConfig =
 
 // Adjust these to match your site's exact breakpoint values (desktop-first)
 const BREAKPOINTS = {
-  lg: "(max-width: 1024px)",
-  md: "(max-width: 768px)",
-  sm: "(max-width: 640px)",
+  lg: "(width <= 64em)",
+  md: "(width <= 48em)",
+  sm: "(width <= 30em)",
 } as const;
 
 function resolveSlidesPerView(config: SlidesPerViewConfig): number {
